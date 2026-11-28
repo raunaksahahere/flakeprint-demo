@@ -1,0 +1,12 @@
+# Run the suite several times on Linux, Windows and macOS, in two timezones.
+name: stress
+on:
+  workflow_dispatch:
+jobs:
+  stress:
+    uses: raunaksahahere/flakeprint/.github/workflows/stress.yml@v0
+    with:
+      command: npm test --silent
+      results: reports/*.xml
+      runs: 4
+      env: TZ=UTC TZ=Asia/Kolkata
