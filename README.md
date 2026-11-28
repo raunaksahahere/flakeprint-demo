@@ -12,7 +12,7 @@ A tiny suite that shows [Flakeprint](https://github.com/raunaksahahere/flakeprin
 Try it:
 
 1. **ci** runs on every push. Attempt 1 fails (the webhook test). Click **Re-run failed jobs**: attempt 2 is green for that test, and the job summary shows it as *confirmed flaky* with links to both attempts. An issue is opened for it, and history is stored on the `flakeprint-data` branch.
-2. **stress** (Actions → stress → Run workflow) runs the suite 4 times on Linux, Windows and macOS with `TZ=UTC` and `TZ=Asia/Kolkata`, and reports flaky and environment-dependent tests per runner.
+2. **stress** (Actions → stress → Run workflow) runs the suite 4 times on Linux, Windows and macOS with `TZ=UTC` and `TZ=Asia/Kolkata`, and reports flaky and environment-dependent tests per runner. (The webhook test always fails there, because stress runs never become "attempt 2". On Windows the timezone bug does not show up, because Node on Windows ignores IANA `TZ` values — a real platform difference the matrix surfaces.)
 3. Locally, with Docker: download `flakeprint.mjs` from the [latest release](https://github.com/raunaksahahere/flakeprint/releases/latest), then
    `node flakeprint.mjs stress --runs 4 --image node:22-alpine --image node:24-alpine --env TZ=UTC --env TZ=Asia/Kolkata --results 'reports/*.xml' -- npm test --silent`
 
