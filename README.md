@@ -1,5 +1,7 @@
 # Flakeprint demo
 
+![flaky tests](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/raunaksahahere/flakeprint-demo/flakeprint-data/badge.json)
+
 A tiny suite that shows [Flakeprint](https://github.com/raunaksahahere/flakeprint) on real GitHub Actions runs.
 
 | Test | Behaviour | What Flakeprint says |
