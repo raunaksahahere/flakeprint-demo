@@ -1,0 +1,57 @@
+{
+  "schema": "flakeprint.capsule/v1",
+  "repo": "raunaksahahere/flakeprint-demo",
+  "testId": "test/checkout.test.js::test::payment webhook arrives before timeout",
+  "idHash": "a4532dc8fcbc4531",
+  "state": "confirmed-flaky",
+  "sha": "5b96ae2e716fcb190485143c3b6af1958553ab5b",
+  "settingsKey": "s_71e8dead2b09",
+  "pattern": "FAIL→PASS→PASS",
+  "fingerprints": [
+    "fp_376d220b4808"
+  ],
+  "comparisonMethod": "same-commit-same-settings",
+  "detectorVersion": "flakeprint-detector/0.10.0",
+  "executions": [
+    {
+      "runId": "46224963802",
+      "runAttempt": 1,
+      "jobKey": "j_71e8dead2b",
+      "outcome": "failed",
+      "fingerprint": "fp_376d220b4808",
+      "recordedAt": "2026-11-29T04:28:56.166Z",
+      "links": {
+        "run": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802",
+        "attempt": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/attempts/1",
+        "job": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/job/141227836578"
+      }
+    },
+    {
+      "runId": "46224963802",
+      "runAttempt": 2,
+      "jobKey": "j_71e8dead2b",
+      "outcome": "passed",
+      "recordedAt": "2026-11-29T06:22:07.519Z",
+      "links": {
+        "run": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802",
+        "attempt": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/attempts/2",
+        "job": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/job/141253235899"
+      }
+    },
+    {
+      "runId": "46224963802",
+      "runAttempt": 3,
+      "jobKey": "j_71e8dead2b",
+      "outcome": "passed",
+      "recordedAt": "2026-11-29T09:45:50.517Z",
+      "links": {
+        "run": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802",
+        "attempt": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/attempts/3",
+        "job": "https://github.com/raunaksahahere/flakeprint-demo/actions/runs/46224963802/job/141302594710"
+      }
+    }
+  ],
+  "explanation": "Failed in run 46224963802 attempt 1 and passed in run 46224963802 attempt 2 (a re-run attempt of the same workflow run) on commit 5b96ae2 with identical test settings (s_71e8dead2b09). Same code, same settings, different result.",
+  "id": "cap_6048727dc5f11c48",
+  "detectedAt": "2026-11-29T09:45:52.033Z"
+}
