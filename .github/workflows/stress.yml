@@ -2,11 +2,15 @@
 name: stress
 on:
   workflow_dispatch:
+    inputs:
+      runs:
+        description: Runs per environment
+        default: '4'
 jobs:
   stress:
     uses: raunaksahahere/flakeprint/.github/workflows/stress.yml@v0
     with:
       command: npm test --silent
       results: reports/*.xml
-      runs: 4
+      runs: ${{ fromJSON(inputs.runs || '4') }}
       env: TZ=UTC TZ=Asia/Kolkata
